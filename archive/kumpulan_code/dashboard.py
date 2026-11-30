@@ -30,7 +30,7 @@ except ImportError:
 # ======================================================================
 # KONFIGURASI
 # ======================================================================
-FOLDER = Path(r"D:\Analisis Big Data\archive")
+FOLDER = Path(__file__).resolve().parent.parent
 CSV_FILE = FOLDER / "yellow_tripdata_2019-2020_final.csv"
 PARQUET_FILE = FOLDER / "trips_clean.parquet"
 TAXI_ZONES_DIR = FOLDER / "taxi_zones"      # folder shapefile batas zona

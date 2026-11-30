@@ -1,4 +1,7 @@
 streamlit
 duckdb
 pandas
+numpy
 plotly
+scikit-learn
+geopandas
